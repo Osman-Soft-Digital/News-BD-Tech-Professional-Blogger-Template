@@ -190,8 +190,10 @@ export function ThemePreview() {
               </div>
 
               {view !== 'mobile' && (
-                <div className={`text-sm font-semibold hidden md:block ${themeDark ? 'text-[#e8edf8]' : 'text-[#0a1a4d]'}`}>
-                  প্রযুক্তি, এআই ও সাইবার নিরাপত্তার বিশ্বস্ত বাংলা মাধ্যম
+                <div className={`text-sm font-semibold hidden md:block text-center leading-tight ${themeDark ? 'text-[#e8edf8]' : 'text-[#0a1a4d]'}`}>
+                  Explore Tech.
+                  <br />
+                  Get Smarter. Stay Ahead.
                 </div>
               )}
 
@@ -231,8 +233,8 @@ export function ThemePreview() {
                   <span className="px-3 py-1.5 rounded-xl hover:bg-white/10 whitespace-nowrap">Cyber Security</span>
                   {view !== 'mobile' && (
                     <>
-                      <span className="px-3 py-1.5 rounded-xl hover:bg-white/10 whitespace-nowrap">FinTech</span>
                       <span className="px-3 py-1.5 rounded-xl hover:bg-white/10 whitespace-nowrap">Software</span>
+                      <span className="px-3 py-1.5 rounded-xl hover:bg-white/10 whitespace-nowrap">PC &amp; Hardware</span>
                     </>
                   )}
                 </div>
@@ -295,7 +297,7 @@ export function ThemePreview() {
                       <div className={`flex flex-wrap items-center justify-between gap-3 pt-4 border-t ${lineBorder}`}>
                         <div className="flex items-center gap-2 text-xs font-semibold">
                           <Share2 className="w-3.5 h-3.5 text-[#2563eb]" />
-                          <span>Share: Facebook · Telegram · X · WhatsApp</span>
+                          <span>Share: Facebook · WhatsApp · X</span>
                         </div>
                         <button
                           type="button"
@@ -303,7 +305,7 @@ export function ThemePreview() {
                           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-[#2563eb] text-white cursor-pointer"
                         >
                           {copiedLink ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
-                          {copiedLink ? 'Copied' : 'Copy Link'}
+                          {copiedLink ? 'Copied' : 'Copy link'}
                         </button>
                       </div>
 
@@ -311,13 +313,13 @@ export function ThemePreview() {
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
                         <div className={`p-3 rounded-xl border ${lineBorder} text-xs`}>
                           <div className={`inline-flex items-center gap-1 ${mutedText} mb-1`}>
-                            <ArrowLeft className="w-3 h-3" /> Previous Post
+                            <ArrowLeft className="w-3 h-3" /> Newer post
                           </div>
                           <div className="font-semibold line-clamp-1">{VERIFIED_ARTICLES[1].title}</div>
                         </div>
                         <div className={`p-3 rounded-xl border ${lineBorder} text-xs sm:text-right`}>
                           <div className={`inline-flex items-center gap-1 ${mutedText} mb-1`}>
-                            Next Post <ArrowRight className="w-3 h-3" />
+                            Older post <ArrowRight className="w-3 h-3" />
                           </div>
                           <div className="font-semibold line-clamp-1">{VERIFIED_ARTICLES[2].title}</div>
                         </div>
@@ -335,7 +337,7 @@ export function ThemePreview() {
                                 : `${lineBorder} ${mutedText}`
                             }`}
                           >
-                            Blogger Comments
+                            Name or Google
                           </button>
                           <button
                             type="button"
@@ -346,13 +348,13 @@ export function ThemePreview() {
                                 : `${lineBorder} ${mutedText}`
                             }`}
                           >
-                            Facebook Comments
+                            Facebook
                           </button>
                         </div>
                         <div className={`p-4 rounded-xl border ${lineBorder} text-xs ${mutedText}`}>
                           {commentTab === 'blogger'
-                            ? 'Native Blogger threaded comment container (#comments) ready for reader discussions.'
-                            : 'Integrated Facebook Comments tab panel (.fbpane) for social reader engagement.'}
+                            ? 'Native Blogger comment iframe (#cfr) — Name or Google account commenting.'
+                            : 'Integrated Facebook Comments plugin (.fb-comments) inside #cf tab panel.'}
                         </div>
                       </div>
                     </div>
@@ -363,26 +365,29 @@ export function ThemePreview() {
                     <div className={`rounded-2xl border p-4 ${cardSurface}`}>
                       <h4 className="font-bold text-sm mb-3">Popular Posts</h4>
                       <div className="space-y-3">
-                        {VERIFIED_ARTICLES.slice(0, 3).map((item) => (
-                          <div key={item.id} className={`pb-2.5 border-b last:border-b-0 last:pb-0 ${lineBorder}`}>
-                            <div className="text-xs font-semibold line-clamp-2">{item.title}</div>
-                            <div className={`text-[11px] mt-1 ${mutedText}`}>
-                              {item.category} · {item.date}
+                        {VERIFIED_ARTICLES.slice(0, 3).map((item, idx) => (
+                          <div key={item.id} className={`flex items-start gap-2.5 pb-2.5 border-b last:border-b-0 last:pb-0 ${lineBorder}`}>
+                            <span className="w-5 h-5 rounded-full bg-[#2563eb] text-white text-[11px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                              {idx + 1}
+                            </span>
+                            <div className="min-w-0">
+                              <div className="text-xs font-semibold line-clamp-2">{item.title}</div>
+                              <div className={`text-[11px] mt-1 ${mutedText}`}>{item.category}</div>
                             </div>
                           </div>
                         ))}
                       </div>
                     </div>
-                    <div className="rounded-2xl p-4 text-white bg-gradient-to-br from-[#0a1a4d] to-[#1d4ed8]">
+                    <div className="rounded-2xl p-4 text-white bg-gradient-to-br from-[#0d9488] to-[#1d4ed8]">
                       <div className="flex items-center justify-between mb-1">
-                        <h4 className="font-bold text-sm">Newsletter</h4>
+                        <h4 className="font-bold text-sm">Subscribe to our Newsletter</h4>
                         <Mail className="w-4 h-4 text-amber-300" />
                       </div>
-                      <p className="text-xs text-blue-100 mb-3">নতুন টেক আপডেট সরাসরি ইনবক্সে পান।</p>
+                      <p className="text-xs text-blue-100 mb-3">Get the latest updates, tips and offers first.</p>
                       <div className="bg-white text-slate-900 rounded-full px-3 py-1.5 text-xs mb-2">
-                        you@example.com
+                        Enter your email...
                       </div>
-                      <div className="bg-[#0a1a4d] text-white text-center rounded-full py-1.5 text-xs font-bold">
+                      <div className="bg-[#1e40af] text-white text-center rounded-full py-1.5 text-xs font-bold">
                         Subscribe
                       </div>
                     </div>

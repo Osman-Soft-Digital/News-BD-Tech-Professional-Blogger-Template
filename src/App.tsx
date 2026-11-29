@@ -134,14 +134,14 @@ export default function App() {
               </div>
             </div>
 
-            {/* Honest Environment & Source Preservation Notice */}
+            {/* Source Preservation Notice */}
             <div className="mt-10 rounded-xl border border-slate-200 bg-slate-50 p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div className="text-sm text-slate-700 leading-relaxed">
-                <strong className="text-slate-900">Source Integrity &amp; Publishing Note:</strong> মূল Blogger XML
-                থিম ফাইলগুলো আপনার লোকাল ফোল্ডারে অপরিবর্তিত রেখে নিচের README, Banner, Logo এবং
-                <span className="font-mono text-xs mx-1">THEME_PROTECTION_POLICY.md</span> যুক্ত করে
-                <span className="font-mono text-xs mx-1">Osman-Soft-Digital/OSD-Tech-Theme</span>
-                রিপোজিটরিতে Push করুন। কোনো থিম সোর্স কোড বা ফিচার পরিবর্তন করা হয়নি।
+                <strong className="text-slate-900">Source Integrity &amp; Publishing Note:</strong> আপনার দেওয়া মূল
+                Blogger XML টেমপ্লেট ফাইলটি একদম অপরিবর্তিত অবস্থায়{' '}
+                <span className="font-mono text-xs mx-1">news-bd-tech-template.xml</span> হিসেবে সংরক্ষণ করা হয়েছে।
+                কোনো HTML, CSS, JavaScript বা XML কোড পরিবর্তন করা হয়নি—শুধু এর কাঠামো অনুযায়ী{' '}
+                <span className="font-mono text-xs mx-1">README.md</span>, ডকুমেন্টেশন, ব্যানার ও প্রিভিউ সাজানো হয়েছে।
               </div>
               <a
                 href={REPO_INFO.liveDemoUrl}

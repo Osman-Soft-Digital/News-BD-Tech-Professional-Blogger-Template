@@ -6,19 +6,21 @@ export function PublishGuide() {
   const [copiedDesc, setCopiedDesc] = useState(false);
   const [copiedCmd, setCopiedCmd] = useState(false);
 
-  const publishCommands = `# 1. Inside your local untouched News BD Tech theme folder:
+  const publishCommands = `# 1. Inside your repository folder containing your untouched XML template:
+#    news-bd-tech-template.xml
 mkdir -p assets/screenshots
 
-# 2. Copy the generated README.md, THEME_PROTECTION_POLICY.md, and assets/
-#    (banner.svg, logo.svg, logo.jpg) plus your 4 authentic screenshots:
+# 2. Ensure README.md, THEME_PROTECTION_POLICY.md, and assets/
+#    (banner.svg, logo.svg, logo.jpg) plus your authentic screenshots:
 #    assets/screenshots/homepage-desktop.png
 #    assets/screenshots/mobile-view.png
 #    assets/screenshots/dark-mode.png
 #    assets/screenshots/post-details.png
+#    assets/screenshots/sidebar-footer.png
 
-# 3. Initialize Git and create the repository under Osman-Soft-Digital:
+# 3. Initialize Git and push to Osman-Soft-Digital/OSD-Tech-Theme:
 git init -b main
-git add .
+git add news-bd-tech-template.xml README.md THEME_PROTECTION_POLICY.md assets/
 git commit -m "feat: publish News BD Tech (OSD-Tech-Theme) with official README and branding"
 
 # 4. Create & push via GitHub CLI (or create empty repo on github.com first):
