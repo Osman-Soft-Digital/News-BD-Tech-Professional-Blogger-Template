@@ -205,6 +205,9 @@ export const README_MARKDOWN = `<div align="center">
     <a href="https://news-bd-tech.blogspot.com/" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-2563eb?style=for-the-badge&logo=blogger&logoColor=white" alt="Live Demo" />
     </a>
+    <a href="news-bd-tech-template.xml" download>
+      <img src="https://img.shields.io/badge/Download-Theme%20XML-0a1a4d?style=for-the-badge&logo=codeforces&logoColor=white" alt="Download Theme XML" />
+    </a>
     <a href="https://github.com/Osman-Soft-Digital">
       <img src="https://img.shields.io/badge/Organization-Osman--Soft--Digital-0a1a4d?style=for-the-badge&logo=github&logoColor=white" alt="Organization" />
     </a>
@@ -376,7 +379,7 @@ Every feature below is documented directly from \`news-bd-tech-template.xml\` an
 
 ## Installation Guide
 
-1. **Download the Official Template** from [\`Osman-Soft-Digital/OSD-Tech-Theme\`](https://github.com/Osman-Soft-Digital/OSD-Tech-Theme) and locate \`news-bd-tech-template.xml\`.
+1. **Download the Official Template** from [\`Osman-Soft-Digital/OSD-Tech-Theme\`](https://github.com/Osman-Soft-Digital/OSD-Tech-Theme) or download [\`news-bd-tech-template.xml\`](news-bd-tech-template.xml) directly.
 2. **Back Up Your Current Blogger Theme** via **Blogger Dashboard -> Theme -> Customize -> Backup -> Download**.
 3. **Install \`news-bd-tech-template.xml\`** via **Blogger Dashboard -> Theme -> Customize -> Restore -> Upload** (or **Edit HTML**).
 4. **Keep Mobile Theme Set to Desktop** in **Theme -> Mobile Settings** so the built-in responsive layout handles mobile viewports.
@@ -469,6 +472,12 @@ This repository and its template files are **not** released under an open-source
 - **Repository:** [https://github.com/Osman-Soft-Digital/OSD-Tech-Theme](https://github.com/Osman-Soft-Digital/OSD-Tech-Theme)
 - **Live Demo & Reference:** [https://news-bd-tech.blogspot.com/](https://news-bd-tech.blogspot.com/)
 - **Policy Reference:** [\`THEME_PROTECTION_POLICY.md\`](THEME_PROTECTION_POLICY.md)
+
+<div align="center">
+  <br />
+  <sub>&copy; News BD Tech — Professional Blogger Template &middot; All Rights Reserved</sub><br />
+  <sub>Developed by <a href="https://github.com/Osman-Soft-Digital"><strong>Osman-Soft-Digital</strong></a></sub>
+</div>
 `;
 
 export const POLICY_MARKDOWN = `# Theme Protection & Developer Identity Policy

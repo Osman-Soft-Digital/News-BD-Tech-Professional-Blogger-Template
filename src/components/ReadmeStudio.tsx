@@ -49,6 +49,15 @@ export function ReadmeStudio() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            <a
+              href="/news-bd-tech-template.xml"
+              download="news-bd-tech-template.xml"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-lg bg-[#2563eb] text-white hover:bg-blue-700 transition-colors whitespace-nowrap shrink-0"
+            >
+              <Download className="w-3.5 h-3.5" />
+              Download Theme (.xml)
+            </a>
+
             <button
               type="button"
               onClick={() =>
@@ -85,7 +94,22 @@ export function ReadmeStudio() {
         </div>
 
         {/* Asset Download Strip */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+          <div className="rounded-xl border border-blue-200 p-4 flex items-center justify-between gap-4 bg-blue-50/50">
+            <div className="min-w-0">
+              <div className="text-sm font-semibold text-slate-900">Blogger Theme XML</div>
+              <div className="text-xs font-mono text-slate-600 truncate">news-bd-tech-template.xml</div>
+            </div>
+            <a
+              href="/news-bd-tech-template.xml"
+              download="news-bd-tech-template.xml"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#2563eb] text-white hover:bg-blue-700 whitespace-nowrap shrink-0"
+            >
+              <Download className="w-3.5 h-3.5" />
+              XML
+            </a>
+          </div>
+
           <div className="rounded-xl border border-slate-200 p-4 flex items-center justify-between gap-4 bg-slate-50/70">
             <div className="min-w-0">
               <div className="text-sm font-semibold text-slate-900">Horizontal Banner</div>
@@ -219,7 +243,7 @@ export function ReadmeStudio() {
                   Blogger XML · Responsive Mobile-First · Light &amp; Dark Mode · Hind Siliguri + Plus Jakarta Sans · Proprietary
                 </div>
 
-                <div>
+                <div className="flex flex-wrap items-center justify-center gap-3">
                   <a
                     href={REPO_INFO.liveDemoUrl}
                     target="_blank"
@@ -228,6 +252,14 @@ export function ReadmeStudio() {
                   >
                     Open Live Demo (news-bd-tech.blogspot.com)
                     <ExternalLink className="w-4 h-4" />
+                  </a>
+                  <a
+                    href="/news-bd-tech-template.xml"
+                    download="news-bd-tech-template.xml"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#0a1a4d] text-white text-sm font-semibold hover:bg-[#123a9c] transition-colors"
+                  >
+                    <Download className="w-4 h-4" />
+                    Download Theme (.xml)
                   </a>
                 </div>
               </div>

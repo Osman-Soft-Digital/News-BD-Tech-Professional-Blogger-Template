@@ -19,6 +19,9 @@
     <a href="https://news-bd-tech.blogspot.com/" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-2563eb?style=for-the-badge&logo=blogger&logoColor=white" alt="Live Demo" />
     </a>
+    <a href="news-bd-tech-template.xml" download>
+      <img src="https://img.shields.io/badge/Download-Theme%20XML-0a1a4d?style=for-the-badge&logo=codeforces&logoColor=white" alt="Download Theme XML" />
+    </a>
     <a href="https://github.com/Osman-Soft-Digital">
       <img src="https://img.shields.io/badge/Organization-Osman--Soft--Digital-0a1a4d?style=for-the-badge&logo=github&logoColor=white" alt="Organization" />
     </a>
@@ -191,7 +194,7 @@ Every feature below is documented directly from `news-bd-tech-template.xml` and 
 ## Installation Guide
 
 1. **Download the Official Template**
-   - Clone or download [`Osman-Soft-Digital/OSD-Tech-Theme`](https://github.com/Osman-Soft-Digital/OSD-Tech-Theme) and locate `news-bd-tech-template.xml`.
+   - Clone or download [`Osman-Soft-Digital/OSD-Tech-Theme`](https://github.com/Osman-Soft-Digital/OSD-Tech-Theme), or download [`news-bd-tech-template.xml`](news-bd-tech-template.xml) directly.
 2. **Back Up Your Current Blogger Theme**
    - Go to **Blogger Dashboard &rarr; Theme &rarr; Customize dropdown &rarr; Backup &rarr; Download**.
 3. **Install `news-bd-tech-template.xml`**
@@ -300,5 +303,6 @@ For commercial licensing, agency deployment, or custom permissions, contact **Os
 
 <div align="center">
   <br />
-  <sub>Maintained with precision by <strong>Osman-Soft-Digital</strong> &middot; News BD Tech — Professional Blogger Template</sub>
+  <sub>&copy; News BD Tech — Professional Blogger Template &middot; All Rights Reserved</sub><br />
+  <sub>Developed by <a href="https://github.com/Osman-Soft-Digital"><strong>Osman-Soft-Digital</strong></a></sub>
 </div>

@@ -1,4 +1,4 @@
-import { ExternalLink, FileCode2, FolderGit2 } from 'lucide-react';
+import { Download, ExternalLink, FileCode2, FolderGit2 } from 'lucide-react';
 import { REPO_INFO } from './data/themePresentation';
 import { ThemePreview } from './components/ThemePreview';
 import { ReadmeStudio } from './components/ReadmeStudio';
@@ -80,20 +80,28 @@ export default function App() {
                   Logo এবং Developer Identity Protection ডকুমেন্টেশন প্রস্তুত করা হয়েছে।
                 </p>
 
-                <div className="flex flex-wrap items-center gap-4 pt-1">
+                <div className="flex flex-wrap items-center gap-3 pt-1">
+                  <a
+                    href="/news-bd-tech-template.xml"
+                    download="news-bd-tech-template.xml"
+                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#2563eb] rounded-lg hover:bg-blue-700 transition-colors whitespace-nowrap shrink-0"
+                  >
+                    <Download className="w-4 h-4" />
+                    Download Theme (.xml)
+                  </a>
                   <a
                     href="#readme-studio"
                     className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-[#0a1a4d] rounded-lg hover:bg-[#123a9c] transition-colors whitespace-nowrap shrink-0"
                   >
                     <FileCode2 className="w-4 h-4" />
-                    Inspect &amp; Download README
+                    README &amp; Assets
                   </a>
                   <a
                     href="#publish-guide"
                     className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-slate-800 border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors whitespace-nowrap shrink-0"
                   >
                     <FolderGit2 className="w-4 h-4" />
-                    GitHub Publish Commands
+                    Publish Guide
                   </a>
                 </div>
               </div>
@@ -169,7 +177,20 @@ export default function App() {
       <footer className="border-t border-slate-200 bg-white py-8">
         <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div>
-            &copy; {new Date().getFullYear()} <strong className="text-slate-800">Osman-Soft-Digital</strong> · News BD Tech — Professional Blogger Template (OSD-Tech-Theme)
+            <div>
+              &copy; {new Date().getFullYear()} News BD Tech — Professional Blogger Template (OSD-Tech-Theme). All rights reserved.
+            </div>
+            <div className="mt-1">
+              Developed by{' '}
+              <a
+                href={REPO_INFO.orgUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-slate-800 hover:text-blue-700 hover:underline underline-offset-2 transition-colors"
+              >
+                Osman-Soft-Digital
+              </a>
+            </div>
           </div>
           <div className="flex items-center gap-5">
             <a

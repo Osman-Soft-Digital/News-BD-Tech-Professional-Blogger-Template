@@ -551,8 +551,20 @@ export function ThemePreview() {
 
             {/* Footer (.site-footer) */}
             <footer className="bg-gradient-to-r from-[#071238] to-[#0a1a4d] text-slate-300 px-4 py-4 text-xs text-center">
-              <div className="font-semibold text-white mb-1">News BD Tech · All Rights Reserved</div>
-              <div className="text-sky-300">Developed by Osman Soft Digital</div>
+              <div className="font-semibold text-white mb-1">
+                &copy; {new Date().getFullYear()} News BD Tech. All rights reserved.
+              </div>
+              <div className="text-slate-400">
+                Developed by{' '}
+                <a
+                  href={REPO_INFO.orgUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-sky-300 hover:text-white hover:underline underline-offset-2 transition-colors"
+                >
+                  Osman Soft Digital
+                </a>
+              </div>
             </footer>
           </div>
         </div>
